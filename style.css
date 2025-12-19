@@ -1,0 +1,521 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.site-header {
+    min-height: 100vh;
+    background: url("Bg pic.png") center / cover no-repeat;
+}
+
+/* NAVBAR */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo {
+    height: 100px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* 🔑 DITO na ang spacing */
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ff6600;
+}
+
+.nav-contact {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+/* HERO GRID LAYOUT */
+.hero-section {
+    display: grid;
+    grid-template-columns: 220px 1fr 300px;
+    gap: 30px;
+    padding: 40px;
+    align-items: center;
+}
+
+/* PROJECTS */
+.projects-panel {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 15px;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+
+    align-items: center; 
+}
+
+/* TITLE */
+.projects-title {
+    color: #d3db30;
+    font-weight: bold;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* EACH PROJECT ITEM */
+.project-item {
+    width: 100%;
+    max-width: 120px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-decoration: none;
+    color: #fff;
+
+    gap: 6px;
+    transition: transform 0.3s ease;
+}
+
+.project-item:hover {
+    transform: scale(1.1);
+}
+
+/* ICON IMAGE */
+.project-item img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain; /* 🔑 FIX uneven icon sizes */
+    display: block;
+}
+
+/* LABEL */
+.project-item span {
+    font-size: 13px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* HERO CONTENT */
+.hero-content {
+    background: rgba(0,0,0,0.6);
+    color: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.hero-content span {
+    color: #ff6600;
+}
+
+.hero-content p {
+    margin: 20px 0;
+    line-height: 1.5;
+}
+
+/* SOCIAL */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    margin-bottom: 22px;
+}
+
+/* BASE STYLE */
+.social-icons a {
+    font-size: 24px;
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* PLATFORM COLORS */
+.social-icons .fa-facebook-f {
+    color: #1877f2;
+}
+
+.social-icons .fa-instagram {
+    color: #e1306c;
+}
+
+.social-icons .fa-youtube {
+    color: #ff0000;
+}
+
+.social-icons .fa-linkedin-in {
+    color: #0a66c2;
+}
+
+/* HOVER EFFECT */
+.social-icons a:hover {
+    transform: scale(1.25);
+    color: #ff6600;
+}
+
+/* BUTTON */
+.btn {
+    background: #ff6600;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+/* STATS */
+.stats-panel {
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 12px;
+    color: #fff;
+}
+
+.stats-panel h3 {
+    text-align: center;
+    color: #0ebf35;
+    margin: 15px 0;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+}
+
+.stat-box {
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.stat-box span {
+    display: block;
+    font-size: 20px;
+    color: #ff6600;
+}
+
+.stats-gif {
+    width: 100%;
+    max-width: 220px;
+    display: block;
+    margin: auto;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    /* Stack the hero content (text on top, image below) */
+    .hero-section {
+        display: grid;
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 20px;
+    }
+
+    /* Stack navigation links vertically with a small gap */
+    .nav-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 0;
+    }
+
+    /* Grid-like flow for project icons; fixed the missing "." selector */
+    .projects-panel {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    /* Ensure each item centers its own content (icon + label) */
+    .project-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 80px; /* Increased slightly to prevent text cramping */
+        text-align: center;
+    }
+
+    /* Keep icons uniform and sharp */
+    .project-item img {
+        width: 45px; /* Slightly larger for better mobile touch */
+        height: 45px;
+        object-fit: contain;
+        margin-bottom: 6px;
+    }
+
+    /* Clean, readable labels under icons */
+    .project-item span {
+        font-size: 12px;
+        line-height: 1.3;
+        display: block;
+        width: 100%;
+    }
+}
+
+/* ================= ABOUT MODAL (PARAPHRASED) ================= */
+
+.about-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+/* SHOW MODAL */
+.about-overlay.is-visible {
+    display: flex;
+}
+
+/* MODAL BOX */
+.about-box {
+    background-color: #0f0f0f;
+    color: #ffffff;
+    width: 90%;
+    max-width: 1100px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 60px;              /* ⬅ dagdag space */
+    border-radius: 14px;
+    position: relative;
+    animation: modalPop 0.4s ease;
+}
+
+/* THEME TOGGLE – UPPER RIGHT */
+.theme-toggle {
+    position: absolute;
+    top: 18px;
+    right: 70px; /* space from close button */
+    z-index: 10;
+}
+
+.theme-toggle button {
+    background: #ff6600;
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background 0.3s ease;
+}
+
+.theme-toggle button:hover {
+    background: #e05500;
+}
+
+/* LIGHT MODE */
+.about-box.light-mode {
+    background-color: #f4f4f4;
+    color: #111111;
+}
+
+/* CLOSE BUTTON */
+.about-close {
+    position: absolute;
+    top: 20px;
+    right: 24px;
+    font-size: 32px;
+    cursor: pointer;
+    color: #ff6600;
+}
+
+/* TEXT SPACING */
+.about-box h2 {
+    margin-bottom: 25px;
+}
+
+.about-box p {
+    margin-bottom: 22px;
+    line-height: 1.8;
+}
+
+/* COUNTERS */
+.about-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;                 /* ⬅ mas luwag */
+    margin-top: 40px;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.stat-number {
+    font-size: 34px;
+    font-weight: bold;
+    color: #ff6600;
+}
+
+/* TIMELINE */
+.about-timeline {
+    margin-top: 70px;
+}
+
+.timeline-row {
+    position: relative;
+    padding-left: 34px;
+    margin-bottom: 35px;       /* ⬅ dagdag spacing */
+}
+
+.timeline-row::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    background: #ff6600;
+    border-radius: 50%;
+}
+
+/* ANIMATION */
+@keyframes modalPop {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .about-box {
+        padding: 40px;
+    }
+}
+
+/* CONTACT DROPDOWN */
+.nav-contact {
+    position: relative;
+}
+
+.contact-dropdown {
+    position: absolute;
+    top: 140%;
+    right: 0;
+    background: #0f0f0f;
+    color: #fff;
+    padding: 14px 18px;
+    border-radius: 10px;
+    min-width: 260px;
+    display: none;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    z-index: 999;
+}
+
+.contact-dropdown p {
+    margin: 0 0 12px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.contact-dropdown p:last-child {
+    margin-bottom: 0;
+}
+
+/* SHOW DROPDOWN */
+.contact-dropdown.active {
+    display: block;
+}
+
+/* LIGHT MODE SUPPORT (OPTIONAL) */
+.about-box.light-mode .contact-dropdown {
+    background: #ffffff;
+    color: #111;
+}
+
+/* READT TO COOPERATE GIF */
+.btn {
+    display: inline-block;
+    padding: 10px 25px;
+    background: #cb600f; 
+    color: #f9f9f9;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+    border: none;
+}
+
+.btn:hover {
+    box-shadow: 0 0 15px #e90808;
+    transform: scale(1.05);
+}
+
+/* MUSIC BACKGROUND */
+    .music-btn {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: rgba(0, 0, 0, 0.7); /* Dark semi-transparent circle */
+        color: white;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%; /* Makes it a circle */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 1000;
+        transition: all 0.3s ease;
+        border: 2px solid white;
+    }
+
+    .music-btn:hover {
+        background: rgba(0, 0, 0, 1);
+        transform: scale(1.1); /* Grows slightly when hovered */
+    }
+
+    #music-icon {
+        font-size: 20px;
+    }
+    
+    /* Adjustments for Mobile Phones */
+@media (max-width: 600px) {
+    .music-btn {
+        width: 40px;  /* Slightly smaller button */
+        height: 40px;
+        bottom: 15px; /* Closer to the corner */
+        right: 15px;
+        background: rgba(0, 0, 0, 0.8); /* Darker for better visibility */
+    }
+    
+    #music-icon {
+        font-size: 16px; /* Smaller icon to fit the button */
+    }
+}

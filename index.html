@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CJE Webpage</title>
+
+    <!-- MAIN CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header class="site-header">
+
+    <!-- ================= NAVBAR ================= -->
+   <div class="nav-container">
+    <img src="CJE LOGO.png" alt="CJE Logo" class="logo">
+
+   <nav class="nav-links">
+    <a href="#" class="active">Home</a>
+    <a href="#" id="openAbout">About Me</a>
+    <a href="#">Skills</a>
+    <a href="#">Services</a>
+
+    <div class="nav-contact">
+        <a href="#" id="contactToggle">Contact</a>
+
+        <div class="contact-dropdown">
+    <p>
+        <strong>📞 Smart Sim</strong><br>
+        <img src="PH FLAG.png" alt="PH Flag" style="width: 20px; vertical-align: middle;">(PH) +63 949 483 3820
+    </p>
+            <p>
+                <strong>✉ Gmail</strong><br>
+                christiannescabusaa@gmail.com
+            </p>
+        </div>
+    </div>
+    </nav>
+    </div>
+
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero-section">
+
+        <!-- ===== LEFT: PROJECTS PANEL ===== -->
+        <aside class="projects-panel">
+            <p class="projects-title">Click Here To View My Projects</p>
+
+            <a href="#" class="project-item">
+                <img src="Python.png" alt="Python Project">
+                <span>Python</span>
+            </a>
+
+            <a href="#" class="project-item">
+                <img src="Java.png" alt="Java Project">
+                <span>Java</span>
+            </a>
+
+            <a href="#" class="project-item">
+                <img src="Javascript.png" alt="JavaScript Project">
+                <span>JavaScript</span>
+            </a>
+
+            <a href="#" class="project-item">
+                <img src="C++.jpg" alt="C++ Project">
+                <span>C++</span>
+            </a>
+
+            <a href="#" class="project-item">
+                <img src="PHP.jpg" alt="PHP Project">
+                <span>PHP</span>
+            </a>
+        </aside>
+
+        <!-- ===== CENTER: HERO CONTENT ===== -->
+        <div class="hero-content">
+            <h1>Hi, it's <span>James</span></h1>
+            <h3>I'm a <span>Full-Stack Developer</span></h3>
+
+            <p>
+                I am an Information Technology graduate from ICCT Colleges Antipolo Campus
+                with strong expertise in technology and web development. As a Full-Stack
+                Developer, I work with Python, C++, Java, JavaScript, PHP, HTML, and CSS
+                to build responsive websites, software applications, and real-world projects.
+            </p>
+
+            <!-- ===== SOCIAL LINKS (ORIGINAL LINKS RETAINED) ===== -->
+            <div class="social-icons">
+                <a href="https://www.facebook.com/onlydyims"
+                   target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="https://www.instagram.com/jamesuu.he/?next=%2F"
+                   target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="https://www.youtube.com/@Dyims24"
+                   target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-youtube"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+
+            <a href="#" class="btn" id="cooperateBtn">Ready to Cooperate?</a>
+        </div>
+
+        <!-- ===== RIGHT: QUICK STATS ===== -->
+        <aside class="stats-panel">
+            <img src="Smashing computer.gif"
+                 alt="Coding Animation"
+                 class="stats-gif">
+
+            <h3>Quick Stats</h3>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <span>5+</span>
+                    Languages
+                </div>
+
+                <div class="stat-box">
+                    <span>10+</span>
+                    Projects
+                </div>
+
+                <div class="stat-box">
+                    <span>Full-Stack</span>
+                    Developer
+                </div>
+
+                <div class="stat-box">
+                    <span>ICCT</span>
+                    Graduate
+                </div>
+            </div>
+        </aside>
+
+    </section>
+    
+
+</header>
+<!-- ================= ABOUT MODAL WINDOW ================= -->
+    <div class="about-overlay" id="aboutModal">
+    <div class="about-box">
+
+        <!-- CLOSE BUTTON -->
+        <span class="about-close" id="closeAbout">&times;</span>
+
+        <!-- THEME TOGGLE -->
+        <div class="theme-toggle">
+            <button id="toggleTheme">🌙 Toggle Theme</button>
+        </div>
+
+        <!-- ABOUT CONTENT -->
+        <div class="about-container">
+
+            <!-- TEXT -->
+            <div class="about-text">
+                <h2>About Me</h2>
+
+                <p>
+                    Hi! I’m <strong>James Dela Cruz</strong>, an IT enthusiast and aspiring
+                    web developer passionate about creating clean, responsive, and functional
+                    websites that work seamlessly across different devices and screen sizes.
+                </p>
+
+                <p>
+                    I enjoy solving layout issues, refining website structures, and bringing
+                    designs to life using Python, Java, JavaScript, C++, HTML, CSS, and PHP.
+                    I constantly explore new techniques to improve performance, responsiveness,
+                    and overall user experience.
+                </p>
+
+                <p>
+                    Currently, I’m working on personal and academic projects to sharpen my
+                    full-stack development skills and build a strong professional portfolio.
+                    I’m always open to learning, collaboration, and new challenges in the tech industry.
+                </p>
+            </div>
+
+            <!-- COUNTERS -->
+            <div class="about-counters">
+                <div class="counter-box">
+                    <span class="stat-number" data-target="10">0</span>
+                    <p>Projects Completed</p>
+                </div>
+
+                <div class="counter-box">
+                    <span class="stat-number" data-target="6">0</span>
+                    <p>Programming Languages</p>
+                </div>
+
+                <div class="counter-box">
+                    <span class="stat-number" data-target="100">0</span>
+                    <p>Commitment Level (%)</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- TIMELINE -->
+        <div class="timeline">
+            <h3>Education & Experience</h3>
+
+            <div class="timeline-item">
+                <span class="dot"></span>
+                <div class="content">
+                    <h4>🎓 ICCT College – Antipolo</h4>
+                    <p>
+                        Developed multiple web-based and system projects as part of
+                        academic requirements, showcasing full-stack development skills,
+                        consistency, and technical proficiency.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <span class="dot"></span>
+                <div class="content">
+                    <h4>💻 Full-Stack Developer – Philippines</h4>
+                    <ul>
+                        <li>Build responsive and user-friendly websites</li>
+                        <li>Handle frontend, backend, and database integration</li>
+                        <li>Solve layout, responsiveness, and performance issues</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- BACKGROUND MUSIC -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<audio id="bgMusic" loop>
+    <source src="BG MUSIC.mp3" type="audio/mpeg">
+</audio>
+
+<div id="music-control" class="music-btn">
+    <i id="music-icon" class="fas fa-volume-mute"></i> </div>
+<script src="script.js"></script>
+
+</body>
+</html>
